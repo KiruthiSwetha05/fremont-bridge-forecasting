@@ -59,7 +59,7 @@ In the last week of training data, Thu 26 Nov was -80% against its recent weekda
 - **Limits:** the model was selected on the windows that report its error, and interval coverage was not tested separately.
 - **Next steps:** weather data (outside this brief), richer holiday flags, or an hourly model.
 
-**Why does Ridge beat the baseline?**
+## 6. Why does Ridge beat the baseline?
 1. Seasonal naive copies one day from last week, so if that day was unusual, the forecast repeats it. Ridge looks at several past weeks as well as calendar details such as weekday, month and holidays.
 
 2. On November–December windows, Ridge's average error was 494 crossings per day, against 684 for the baseline (27.8% lower). A simple 4-week average also beat the baseline (585), which suggests that using more than one week helps. Ridge reduced the error further, to 494.
