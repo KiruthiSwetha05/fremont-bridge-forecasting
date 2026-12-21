@@ -14,7 +14,7 @@ Weekdays peak at 8:00 (369 per hour) and 17:00 (420).
 Weekends peak at 14:00 (189).
 ![](charts/1_commute.png)
 
-## 2. The busier sidewalk depends on the time of day
+## 2. West is busier, more so in the morning.
 On weekdays the West sidewalk carries 63% of crossings at 8:00 and 55% at 17:00.
 This is consistent with a direction-of-travel effect, though the data does not record direction.
 ![](charts/2_sidewalk.png)
